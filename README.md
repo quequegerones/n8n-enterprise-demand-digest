@@ -6,7 +6,7 @@
 
 An n8n workflow that reads n8n's public [Feature Requests forum](https://community.n8n.io/c/feature-requests/5) every Monday and answers one product question: **what do public signals say about possible enterprise needs, and what could a partner or community node cover instead?**
 
-**Latest report: [reports/latest.md](reports/latest.md)** · **Run it live: [open the form](https://gmgerones.app.n8n.cloud/form/4e79744c-2183-4242-9083-e705217cf758)** (runs on my n8n instance with my connections; one fresh run per hour, otherwise it shows the cached result and says so)
+**Latest report: [reports/latest.md](reports/latest.md)** · **Run it live: [open the form](https://gerones.app.n8n.cloud/form/eb79a351-731d-47d3-8c36-dbcab52288e5)** (runs on my n8n instance with my connections; one fresh run per hour, otherwise it shows the cached result and says so)
 
 ## How it works
 
